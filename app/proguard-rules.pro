@@ -1,0 +1,2 @@
+-keep class com.tdtu.smartbank.data.** { *; }
+-keepattributes *Annotation*
